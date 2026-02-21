@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #5E00A3;
+  --color-secondary: #FF5100;
+  --color-accent: #FFB800;
+  --color-bg-soft: #F9F8FD;
+  --color-text-main: #1A0033;
+
+  --radius-3xl: 32px;
+  --radius-2xl: 24px;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-soft text-text-main font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-black tracking-tight;
+  }
+}
+
+.glass {
+  @apply bg-white/70 backdrop-blur-xl border border-white/20 shadow-xl;
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, #5E00A3 0%, #FF5100 100%);
+}
+
+.gradient-accent {
+  background: linear-gradient(135deg, #FF5100 0%, #FFB800 100%);
+}
+
+.tracking-widest-labels {
+  @apply text-[10px] uppercase font-bold tracking-[0.2em] opacity-60;
+}
