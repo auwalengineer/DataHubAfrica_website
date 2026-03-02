@@ -118,7 +118,7 @@ export const Landing: React.FC = () => {
             >
               <div className="relative z-10 bg-white rounded-[40px] p-4 shadow-2xl border border-primary/5">
                 <img 
-                  src="https://drive.google.com/file/d/1eg5kXGuec5SZi1EP4rGiVmfh-gKA49O5/view?usp=sharing" 
+                  src="https://ais-pre-i7wuu6kiibls57rlhts7uj-33871598091.europe-west3.run.app/api/images/83" 
                   alt="App Preview" 
                   className="rounded-[32px] w-full object-cover aspect-[4/5]"
                 />
